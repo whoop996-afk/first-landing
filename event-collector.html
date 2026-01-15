@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Event-collector | Ваш бренд</title>
+    <meta name="description" content="Идемпотентная система сбора аудит‑логов для юридически значимых событий." />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header__inner">
+        <div class="header__brand">
+          <a href="./index.html" class="logo">Ваш бренд</a>
+          <button class="header__burger" aria-label="Меню">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+        <nav class="nav">
+          <a href="./index.html#modules" class="nav__link">Модули</a>
+          <a href="./index.html#systems" class="nav__link">Готовые системы</a>
+          <a href="./index.html#process" class="nav__link">Процесс</a>
+          <a href="./index.html#cases" class="nav__link">Кейсы</a>
+          <a href="./index.html#faq" class="nav__link">FAQ</a>
+        </nav>
+        <a href="./index.html#cta" class="button button--small">Обсудить проект</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="section" style="padding-top: 48px">
+        <div class="container">
+          <a href="./index.html#modules" class="button button--ghost" style="margin-bottom: 24px">← Назад к модулям</a>
+          
+          <div class="product-page">
+            <div class="product-page__image">
+              <img src="./img/audit_log.jpg" alt="Event-collector" />
+            </div>
+            
+            <div class="product-page__content">
+              <div class="eyebrow">Модульный продукт</div>
+              <h1 class="product-page__title">Event-collector</h1>
+              <p class="product-page__subtitle">
+                Идемпотентная система сбора аудит‑логов для юридически значимых событий: транзакции, действия пользователей, уведомления.
+              </p>
+              
+              <div class="product-page__section">
+                <h2 class="section__title">Описание</h2>
+                <p>
+                  Event-collector — это специализированный модуль для сбора и хранения идемпотентных аудит‑логов. 
+                  Система спроектирована для работы с юридически значимыми цифровыми данными и событиями, которые 
+                  требуют строгой документации и возможности восстановления цепочки операций.
+                </p>
+                <p>
+                  Модуль обеспечивает надежное хранение всех критических событий в вашей системе: финансовые транзакции, 
+                  действия пользователей с повышенными правами доступа, уведомления о важных операциях, изменения 
+                  конфигураций и другие события, которые могут потребоваться для аудита, комплаенса или разрешения споров.
+                </p>
+              </div>
+
+              <div class="product-page__section">
+                <h2 class="section__title">Ключевые возможности</h2>
+                <ul class="bullets">
+                  <li><strong>Идемпотентность:</strong> гарантирует отсутствие дубликатов событий даже при повторных запросах</li>
+                  <li><strong>Юридическая значимость:</strong> все логи хранятся с временными метками и криптографическими подписями</li>
+                  <li><strong>Восстановимость:</strong> полная цепочка событий может быть восстановлена в любой момент</li>
+                  <li><strong>Масштабируемость:</strong> архитектура позволяет обрабатывать миллионы событий в день</li>
+                  <li><strong>Интеграция:</strong> легко встраивается в существующую инфраструктуру через API</li>
+                  <li><strong>Аудит и комплаенс:</strong> готовые отчеты для регуляторов и партнеров</li>
+                </ul>
+              </div>
+
+              <div class="product-page__section">
+                <h2 class="section__title">Применение</h2>
+                <p>
+                  <strong>Кейс использования:</strong> доказуемость операций для регуляторов и партнёров, восстановление 
+                  цепочки событий при расследовании инцидентов, обеспечение прозрачности транзакций в финтех‑платформах.
+                </p>
+                <p>
+                  Модуль особенно актуален для финтех‑компаний, платёжных систем, криптовалютных бирж и других сервисов, 
+                  где требуется строгий учет всех операций и возможность предоставить полную историю событий по запросу 
+                  регуляторов или в рамках юридических разбирательств.
+                </p>
+              </div>
+
+              <div class="product-page__section">
+                <h2 class="section__title">Технические детали</h2>
+                <p>
+                  Система построена на принципах event sourcing и обеспечивает гарантированную доставку событий. 
+                  Поддерживает различные форматы данных и может быть интегрирована с популярными системами мониторинга 
+                  и аналитики. Модуль может работать как отдельный микросервис или быть встроен в существующую архитектуру.
+                </p>
+              </div>
+
+              <div class="product-page__cta">
+                <a href="./index.html#cta" class="button">Обсудить интеграцию</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__left">
+          <div class="logo">Ваш бренд</div>
+          <p class="footer__copy">© <span id="year"></span> Ваша компания. Все права защищены.</p>
+        </div>
+        <div class="footer__links">
+          <a href="#top" class="footer__link">Наверх</a>
+          <a href="#" class="footer__link">Политика конфиденциальности</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Каталог решений для B2B SaaS | Ваш бренд</title>
+    <meta
+      name="description"
+      content="Каталог инженерных решений и модулей для B2B SaaS: авторизация, аудит‑логи, мониторинг транзакций, инвентарь и отраслевые платформы."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header__inner">
+        <div class="header__brand">
+          <div class="logo">Ваш бренд</div>
+          <button class="header__toggle" type="button" aria-label="Переключить меню">
+            <span class="header__toggle-line"></span>
+            <span class="header__toggle-line"></span>
+            <span class="header__toggle-line"></span>
+          </button>
+        </div>
+        <nav class="nav">
+          <a href="#modules" class="nav__link">Модули</a>
+          <a href="#systems" class="nav__link">Готовые системы</a>
+          <a href="#process" class="nav__link">Процесс</a>
+          <a href="#cases" class="nav__link">Кейсы</a>
+          <a href="#faq" class="nav__link">FAQ</a>
+        </nav>
+        <a href="#cta" class="button button--small">Обсудить проект</a>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="hero" id="top">
+        <div class="container hero__inner">
+          <div class="hero__content">
+            <p class="eyebrow">Каталог решений для B2B SaaS</p>
+            <h1 class="hero__title">Готовые инженерные модули под ваш SaaS‑продукт</h1>
+            <p class="hero__subtitle">
+              Ускорьте запуск и масштабирование B2B SaaS за счёт готовых модулей авторизации, аудит‑логов, мониторинга
+              транзакций и инвентаря. Мы встраиваем решения в вашу архитектуру без остановки текущего бизнеса.
+            </p>
+            <ul class="hero__list">
+              <li>Фокус на юридически значимых событиях и транзакциях</li>
+              <li>Минимум рисков при масштабировании нагрузки</li>
+              <li>Команда полного цикла: от архитектуры до фронта</li>
+            </ul>
+            <form class="hero__form" id="lead-form">
+              <input type="email" class="input" name="email" placeholder="Рабочий email" required />
+              <button type="submit" class="button">Получить подборку решений</button>
+            </form>
+            <p class="hero__note">Пришлём 2–3 релевантных модуля под ваш стек и бизнес‑модель.</p>
+          </div>
+          <div class="hero__image-placeholder">
+            Архитектура модулей B2B SaaS<br />
+            Авторизация · Логи · Мониторинг · Инвентарь
+          </div>
+        </div>
+      </section>
+
+      <!-- For whom -->
+      <section class="section" id="segments">
+        <div class="container">
+          <div class="section__head">
+            <h2 class="section__title">Для каких B2B SaaS мы создаём решения</h2>
+            <p class="section__subtitle">
+              Работаем с командами, для которых критичны надежность, аудит действий пользователей и прозрачность
+              транзакций.
+            </p>
+          </div>
+          <div class="features">
+            <article class="feature-card">
+              <h3 class="feature-card__title">Финтех и платёжные сервисы</h3>
+              <p class="feature-card__text">
+                Юридически значимые логи, мониторинг USDT‑транзакций, контроль рисковых операций и адресов.
+              </p>
+            </article>
+            <article class="feature-card">
+              <h3 class="feature-card__title">Маркетплейсы и B2B‑платформы</h3>
+              <p class="feature-card__text">
+                Модуль авторизации, единый инвентарь и аудит‑трейлы для операций продавцов и покупателей.
+              </p>
+            </article>
+            <article class="feature-card">
+              <h3 class="feature-card__title">E‑commerce и логистика</h3>
+              <p class="feature-card__text">
+                Решения для учёта товара, управления активами и прозрачного трекинга статусов.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Modules catalog -->
+      <section class="section section--alt" id="modules">
+        <div class="container">
+          <div class="section__head">
+            <h2 class="section__title">Модульные продукты для B2B SaaS</h2>
+            <p class="section__subtitle">
+              Каждый модуль можно встроить в существующую систему или использовать как основу для отдельного сервиса.
+            </p>
+          </div>
+          <div class="features">
+            <article class="feature-card">
+              <div class="feature-card__icon">🔐</div>
+              <h3 class="feature-card__title">Auth‑microservice</h3>
+              <p class="feature-card__text">
+                Бэкенд‑модуль авторизации: email, SMS, вход через Telegram. Подходит для SaaS‑платформ с разными
+                ролями пользователей и повышенными требованиями к безопасности.
+              </p>
+              <p class="feature-card__text">
+                <strong>Кейс:</strong> единый вход для нескольких продуктов, минимизация затрат на поддержку auth.
+              </p>
+            </article>
+            <a href="./event-collector.html" class="feature-card feature-card--link">
+              <img src="./img/audit_log.jpg" alt="Event-collector" class="feature-card__image" />
+              <div class="feature-card__icon">📋</div>
+              <h3 class="feature-card__title">Event‑collector</h3>
+              <p class="feature-card__text">
+                Идемпотентная система сбора аудит‑логов для юридически значимых событий: транзакции, действия
+                пользователей, уведомления.
+              </p>
+              <p class="feature-card__text">
+                <strong>Кейс:</strong> доказуемость операций для регуляторов и партнёров, восстановление цепочки
+                событий.
+              </p>
+            </a>
+            <a href="./skinport-relay.html" class="feature-card feature-card--link">
+              <img src="./img/skinport_graf.jpg" alt="SkinPort Relay" class="feature-card__image" />
+              <div class="feature-card__icon">🎮</div>
+              <h3 class="feature-card__title">SkinPort Relay</h3>
+              <p class="feature-card__text">
+                Система кеширования и сопоставления виртуальных товаров (скинов) с SkinPort для поиска, покупки и
+                перепродажи ликвидных активов.
+              </p>
+              <p class="feature-card__text">
+                <strong>Кейс:</strong> автоматизация работы с игровыми активами и ценообразованием.
+              </p>
+            </a>
+          </div>
+          <div class="features" style="margin-top: 20px">
+            <article class="feature-card">
+              <div class="feature-card__icon">💸</div>
+              <h3 class="feature-card__title">USDT‑Monitor</h3>
+              <p class="feature-card__text">
+                Мониторинг и логирование USDT‑транзакций в сети Tron: анализ всех операций или наблюдение за выбранным
+                пулом адресов, токенов и эвентов.
+              </p>
+              <p class="feature-card__text">
+                <strong>Кейс:</strong> комплаенс‑контроль, выявление подозрительных паттернов и спящих адресов.
+              </p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-card__icon">⚙️</div>
+              <h3 class="feature-card__title">Кастомные модули</h3>
+              <p class="feature-card__text">
+                Разработка модулей под узкие требования вашего SaaS: биллинг, интеграции, оркестрация внутренних
+                сервисов.
+              </p>
+              <p class="feature-card__text">
+                <strong>Кейс:</strong> минимизация технического долга и отказ от «заплаток» в проде.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Systems -->
+      <section class="section" id="systems">
+        <div class="container">
+          <div class="section__head">
+            <h2 class="section__title">Готовые системы под ключ</h2>
+            <p class="section__subtitle">
+              Комплексные решения, которые можно адаптировать под вашу предметную область и бренд.
+            </p>
+          </div>
+          <div class="pricing">
+            <article class="pricing-card">
+              <div class="pricing-card__badge">Инвентарь и каталог</div>
+              <h3 class="pricing-card__title">WikiParts</h3>
+              <p class="pricing-card__price">Платформа учёта товаров</p>
+              <ul class="pricing-card__list">
+                <li>Бэкенд, фронтенд и бот для ведения ассортимента</li>
+                <li>Интеграции с Uzum, 1С, CRM и другими системами</li>
+                <li>Готовый фундамент для B2B‑складских и дистрибуционных решений</li>
+              </ul>
+            </article>
+            <article class="pricing-card">
+              <div class="pricing-card__badge">Инфраструктура</div>
+              <h3 class="pricing-card__title">ELKA</h3>
+              <p class="pricing-card__price">Управление зарядными станциями</p>
+              <ul class="pricing-card__list">
+                <li>Коммерческие зарядные станции и биллинг</li>
+                <li>Личный кабинет, отчётность и статусы устройств</li>
+                <li>Можно адаптировать под другие IoT‑активы</li>
+              </ul>
+            </article>
+          </div>
+          <div class="pricing" style="margin-top: 20px">
+            <article class="pricing-card">
+              <div class="pricing-card__badge">Сервисы под рынок</div>
+              <h3 class="pricing-card__title">GETHELP</h3>
+              <p class="pricing-card__price">Маркетплейс услуг и профессионалов</p>
+              <ul class="pricing-card__list">
+                <li>Платформа подборa специалистов и услуг</li>
+                <li>Модели рейтингов, отзывов и бронирования</li>
+                <li>Можно перенастроить под ваш регион и нишу</li>
+              </ul>
+            </article>
+            <article class="pricing-card">
+              <div class="pricing-card__badge">Логистика</div>
+              <h3 class="pricing-card__title">GETCONTAINERS.COM</h3>
+              <p class="pricing-card__price">Платформа контейнеров</p>
+              <ul class="pricing-card__list">
+                <li>Бэкенд, фронтенд и панель управления</li>
+                <li>Покупка, продажа и аренда морских контейнеров</li>
+                <li>Можно адаптировать под вагоны или другие активы</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Process -->
+      <section class="section section--alt" id="process">
+        <div class="container steps">
+          <div class="section__head">
+            <h2 class="section__title">Как мы внедряем решения в ваш SaaS</h2>
+            <p class="section__subtitle">
+              Работаем как кросс‑функциональное агентство полного цикла — от аудита архитектуры до релиза и поддержки.
+            </p>
+          </div>
+          <div class="steps__list">
+            <div class="step">
+              <div class="step__number">1</div>
+              <div>
+                <h3 class="step__title">Диагностика и мэппинг</h3>
+                <p class="step__text">
+                  Разбираем текущий стек, бизнес‑процессы и узкие места. Формируем карту точек интеграции модулей.
+                </p>
+              </div>
+            </div>
+            <div class="step">
+              <div class="step__number">2</div>
+              <div>
+                <h3 class="step__title">Архитектура и подбор модулей</h3>
+                <p class="step__text">
+                  Согласуем архитектурные решения, выбираем готовые модули и оцениваем доработки под ваши требования.
+                </p>
+              </div>
+            </div>
+            <div class="step">
+              <div class="step__number">3</div>
+              <div>
+                <h3 class="step__title">Реализация и интеграция</h3>
+                <p class="step__text">
+                  Разработка, обвязка, QA и нагрузочные тесты. Держим вас в курсе через короткие спринты и демо.
+                </p>
+              </div>
+            </div>
+            <div class="step">
+              <div class="step__number">4</div>
+              <div>
+                <h3 class="step__title">Поддержка и развитие</h3>
+                <p class="step__text">
+                  Сопровождение, мониторинг метрик и план развития модулей вместе с ростом вашего SaaS.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Cases -->
+      <section class="section" id="cases">
+        <div class="container">
+          <div class="section__head">
+            <h2 class="section__title">Примеры результатов для B2B‑команд</h2>
+            <p class="section__subtitle">
+              Форматы и цифры условные — замените на реальные, когда будете готовы раскрыть кейсы.
+            </p>
+          </div>
+          <div class="testimonials">
+            <article class="testimonial">
+              <p class="testimonial__text">
+                «Внедрили модуль Event‑collector и USDT‑Monitor в наш финтех‑SaaS. Команда помогла выстроить аудит‑логи
+                под требования партнёров и регуляторов, сократили время на разбор инцидентов в 3 раза».
+              </p>
+              <div class="testimonial__author">COO B2B финтех‑платформы</div>
+            </article>
+            <article class="testimonial">
+              <p class="testimonial__text">
+                «На базе WikiParts запустили систему учёта товаров для B2B‑дистрибуции. Через 6 недель у нас уже был
+                рабочий продукт с интеграциями в 1С и CRM, без простоя существующих процессов».
+              </p>
+              <div class="testimonial__author">Продуктовый директор B2B‑маркетплейса</div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="section section--alt" id="faq">
+        <div class="container">
+          <div class="section__head">
+            <h2 class="section__title">Частые вопросы от B2B SaaS‑команд</h2>
+            <p class="section__subtitle">Закрываем ключевые технические и юридические вопросы заранее.</p>
+          </div>
+          <div class="faq">
+            <details class="faq__item" open>
+              <summary>Вы работаете с нашим стеком и облаком?</summary>
+              <p>
+                Да, подбираем решения под ваш стек (например, PostgreSQL, Kafka, Kubernetes) и инфраструктуру (AWS,
+                GCP, Azure, on‑prem). При необходимости предложим оптимизации.
+              </p>
+            </details>
+            <details class="faq__item">
+              <summary>Насколько решения подходят под юридически значимые события?</summary>
+              <p>
+                Event‑collector и смежные модули спроектированы с прицелом на юридическую значимость: идемпотентность,
+                целостность и восстановимость событий.
+              </p>
+            </details>
+            <details class="faq__item">
+              <summary>Как вы обеспечиваете безопасность и доступы?</summary>
+              <p>
+                Разделяем окружения, работаем по принципу минимально необходимых прав, подключаемся через VPN или
+                bastion‑host, ведём детальные логи действий.
+              </p>
+            </details>
+            <details class="faq__item">
+              <summary>Как устроены сроки и формат сотрудничества?</summary>
+              <p>
+                Обычно стартуем с диагностики (1–2 недели), затем пилот по одному модулю. Далее — проектный формат или
+                ретейнер с гарантированным количеством часов в месяц.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- Final CTA -->
+      <section class="section cta" id="cta">
+        <div class="container cta__inner">
+          <div>
+            <h2 class="section__title">Опишите свой B2B SaaS — подберём модули под вас</h2>
+            <p>Расскажите, какие задачи стоят сейчас: мы предложим конкретные модули и формат внедрения.</p>
+          </div>
+          <form class="cta__form" id="cta-form">
+            <input type="text" class="input" name="company" placeholder="Название компании" required />
+            <input type="text" class="input" name="product" placeholder="Ваш SaaS‑продукт / ниша" required />
+            <button type="submit" class="button">Получить консультацию</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__left">
+          <div class="logo">Ваш бренд</div>
+          <p class="footer__copy">© <span id="year"></span> Ваша компания. Все права защищены.</p>
+        </div>
+        <div class="footer__links">
+          <a href="#top" class="footer__link">Наверх</a>
+          <a href="#" class="footer__link">Политика конфиденциальности</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
+
