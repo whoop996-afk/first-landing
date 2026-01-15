@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Auth-microservice | Ваш бренд</title>
+    <meta name="description" content="Бэкенд-модуль авторизации: email, SMS, вход через Telegram для SaaS-платформ." />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header__inner">
+        <div class="header__brand">
+          <a href="./index.html" class="logo">Ваш бренд</a>
+          <button class="header__burger" aria-label="Меню">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+        <nav class="nav">
+          <a href="./index.html#modules" class="nav__link">Модули</a>
+          <a href="./index.html#systems" class="nav__link">Готовые системы</a>
+          <a href="./index.html#process" class="nav__link">Процесс</a>
+          <a href="./index.html#cases" class="nav__link">Кейсы</a>
+          <a href="./index.html#faq" class="nav__link">FAQ</a>
+        </nav>
+        <a href="./index.html#cta" class="button button--small">Обсудить проект</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="section" style="padding-top: 48px">
+        <div class="container">
+          <a href="./index.html#modules" class="button button--ghost" style="margin-bottom: 24px">← Назад к модулям</a>
+
+          <div class="product-page">
+            <div class="product-page__image">
+              <img src="./img/telegram_login.png" alt="Auth-microservice" />
+            </div>
+
+            <div class="product-page__content">
+              <div class="eyebrow">Модульный продукт</div>
+              <h1 class="product-page__title">Auth-microservice</h1>
+              <p class="product-page__subtitle">
+                Бэкенд-модуль авторизации: email, SMS, вход через Telegram. Подходит для SaaS-платформ с разными ролями пользователей и повышенными требованиями к безопасности.
+              </p>
+
+              <div class="product-page__section">
+                <h2 class="section__title">Описание</h2>
+                <p>
+                  Auth-microservice — это универсальный модуль авторизации и аутентификации, который можно быстро
+                  интегрировать в существующие SaaS-решения. Модуль поддерживает различные способы входа: традиционная
+                  авторизация через email и пароль, двухфакторная аутентификация через SMS и удобный вход через Telegram.
+                </p>
+                <p>
+                  Система спроектирована для работы с множеством ролей пользователей и обеспечивает гибкую настройку
+                  прав доступа. Это позволяет создавать единый вход для нескольких продуктов и сервисов, значительно
+                  упрощая управление пользователями и снижая затраты на поддержку.
+                </p>
+              </div>
+
+              <div class="product-page__section">
+                <h2 class="section__title">Ключевые возможности</h2>
+                <ul class="bullets">
+                  <li><strong>Множественные способы входа:</strong> email, SMS, Telegram, OAuth интеграции</li>
+                  <li><strong>Двухфакторная аутентификация:</strong> повышенная безопасность с TOTP и SMS</li>
+                  <li><strong>Гибкая система ролей:</strong> настройка прав доступа для разных типов пользователей</li>
+                  <li><strong>Единый вход:</strong> SSO для нескольких продуктов и сервисов</li>
+                  <li><strong>Мониторинг сессий:</strong> отслеживание активности пользователей</li>
+                  <li><strong>API интеграция:</strong> готовые эндпоинты для внешних систем</li>
+                  <li><strong>Масштабируемость:</strong> поддержка миллионов пользователей</li>
+                </ul>
+              </div>
+
+              <div class="product-page__section">
+                <h2 class="section__title">Применение</h2>
+                <p>
+                  <strong>Кейс использования:</strong> единый вход для нескольких продуктов, минимизация затрат на поддержку auth.
+                </p>
+                <p>
+                  Модуль идеально подходит для SaaS-платформ с большим количеством пользователей и сложной структурой
+                  прав доступа. Особенно полезен для компаний, которые развивают экосистему продуктов и нуждаются в
+                  единой системе авторизации. Система часто используется в финтех-приложениях, корпоративных платформах
+                  и B2B-сервисах, где безопасность и удобство входа критически важны.
+                </p>
+              </div>
+
+              <div class="product-page__section">
+                <h2 class="section__title">Технические детали</h2>
+                <p>
+                  Модуль построен на микросервисной архитектуре и может работать как отдельный сервис или быть
+                  интегрирован в существующую инфраструктуру. Поддерживает различные базы данных и системы кеширования.
+                  Реализованы механизмы защиты от brute-force атак, rate limiting и шифрование чувствительных данных.
+                </p>
+                <p>
+                  Система обеспечивает высокую доступность и отказоустойчивость, с поддержкой горизонтального
+                  масштабирования для обработки пиковых нагрузок.
+                </p>
+              </div>
+
+              <div class="product-page__cta">
+                <a href="./index.html#cta" class="button">Обсудить интеграцию</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__left">
+          <div class="logo">Ваш бренд</div>
+          <p class="footer__copy">© <span id="year"></span> Ваша компания. Все права защищены.</p>
+        </div>
+        <div class="footer__links">
+          <a href="#top" class="footer__link">Наверх</a>
+          <a href="#" class="footer__link">Политика конфиденциальности</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
